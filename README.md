@@ -1,72 +1,36 @@
-
-# Bernardo Lopes
-
 <p align="center">
-  <strong>Estudante de Engenharia de Software na PUC Minas · Desenvolvimento Web · Automação</strong>
+  <a href="https://bernardoapl.github.io/PerfilOriginal/"><img src="assets/hero.svg" width="100%" alt="Bernardo Lopes. Engenheiro de Dados na Ambientar. Estudante de Engenharia de Software na PUC Minas." /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bernardo-lopes-3500b92b6/">LinkedIn</a> ·
-  <a href="https://bernardoapl.github.io/PerfilOriginal/">Portfólio</a> ·
-  <a href="mailto:b.lopes.software@gmail.com">E-mail</a>
-</p>
-
----
-
-## Sobre mim
-
-Sou estudante de Engenharia de Software na PUC Minas, com foco no desenvolvimento de sistemas web, automações e soluções tecnológicas para problemas reais.
-
-Busco desenvolver aplicações eficientes, escaláveis e bem estruturadas, priorizando a qualidade do código, a experiência do usuário e a integração entre tecnologias.
-
-## Projeto em destaque
-
-### 🏆 1x Melhor Projeto de Software da Puc
-
-Plataforma de gestão para um pesqueiro, com funcionalidades de controle de estoque, locações, reservas, dashboards e centralização de informações operacionais.
-
-**Tecnologias:** Java · Spring Boot · React · TypeScript · MySQL
-
-**Reconhecimento:** Melhor Projeto de TI do Semestre na PUC Minas.
-
-[Ver reconhecimento no LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7439712755990978560/)
-
-## Tecnologias
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,python,flask,mysql,git,githubactions" alt="Tecnologias utilizadas" />
-</p>
-
-## Contato
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/bernardo-lopes-3500b92b6/">
-    <img src="https://img.shields.io/badge/LinkedIn-Bernardo%20Lopes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://bernardoapl.github.io/PerfilOriginal/">
-    <img src="https://img.shields.io/badge/Portfólio-Website-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" />
-  </a>
-</p>
-
-## Atividade no GitHub
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/BernardoApl/BernardoApl/output/github-contribution-grid-snake.svg" alt="Animação das contribuições no GitHub" />
-</p>
-
-
-## Estatísticas do GitHub
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=BernardoApl&show_icons=true&theme=github_dark&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BernardoApl&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas" />
+  Construo <strong>pipelines, dashboards e sistemas web</strong> que tiram trabalho repetitivo do caminho.<br />
+  Aberto a estágio, vagas júnior e projetos de web, backend e automação.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=BernardoApl&theme=github-dark-blue&hide_border=true" alt="Sequência de contribuições" />
+  <a href="https://bernardoapl.github.io/PerfilOriginal/"><img src="assets/btn-portfolio.svg" width="30%" alt="Ver portfólio" /></a>
+  <a href="https://www.linkedin.com/in/bernardo-lopes-3500b92b6/"><img src="assets/btn-linkedin.svg" width="30%" alt="LinkedIn" /></a>
+  <a href="mailto:b.lopes.software@gmail.com"><img src="assets/btn-email.svg" width="30%" alt="E-mail" /></a>
 </p>
 
-  <a href="https://github.com/BernardoApl?tab=repositories">
-    <img src="https://img.shields.io/badge/Explorar_repositórios_e_linguagens-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver linguagens por repositório" />
-  </a>
+## Em cartaz
+
+<a href="https://www.linkedin.com/feed/update/urn:li:activity:7439712755990978560/"><img src="assets/projeto-premiado.svg" width="100%" alt="Melhor Projeto de TI do Semestre na PUC Minas: sistema de gestão para pesqueiro, com estoque, locações, reservas e dashboards. Java, Spring Boot, React, TypeScript e MySQL. Ver reconhecimento no LinkedIn." /></a>
+
+## Filmografia
+
+<p align="center">
+  <a href="https://github.com/BernardoApl/Sistema-de-Moeda-Estudantil"><img src="assets/moeda-estudantil.svg" width="32%" alt="Sistema de Moeda Estudantil, em Python e Flask" /></a>
+  <a href="https://github.com/BernardoApl/Folha-pagamenot-Docker"><img src="assets/folha-de-pagamento.svg" width="32%" alt="Folha de Pagamento, em Java, TypeScript e Docker" /></a>
+  <a href="https://github.com/BernardoApl/survey-technical-debt-perception-roles"><img src="assets/divida-tecnica.svg" width="32%" alt="Pesquisa sobre dívida técnica: o mesmo código, visões diferentes" /></a>
+</p>
+
+## Bastidores
+
+<img src="assets/tecnologias.svg" width="100%" alt="Dados: PostgreSQL, MySQL, Power BI. Backend: Java, Spring Boot, Python, Flask. Web: React, TypeScript. Automação: n8n, GitHub Actions. Infraestrutura: Docker, Git." />
+
+## Em produção
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/BernardoApl/BernardoApl/output/github-contribution-grid-snake.svg" width="100%" alt="Animação das minhas contribuições no GitHub" />
 </p>
