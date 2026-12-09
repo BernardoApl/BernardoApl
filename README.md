@@ -17,7 +17,7 @@
 
 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7439712755990978560/"><img src="assets/projeto-premiado.svg" width="100%" alt="Melhor Projeto de TI do Semestre na PUC Minas: sistema de gestão para pesqueiro, com estoque, locações, reservas e dashboards. Java, Spring Boot, React, TypeScript e MySQL. Ver reconhecimento no LinkedIn." /></a>
 
-## Filmografia
+## --
 
 <p align="center">
   <a href="https://github.com/BernardoApl/Sistema-de-Moeda-Estudantil"><img src="assets/moeda-estudantil.svg" width="32%" alt="Sistema de Moeda Estudantil, em Python e Flask" /></a>
@@ -25,7 +25,7 @@
   <a href="https://github.com/BernardoApl/survey-technical-debt-perception-roles"><img src="assets/divida-tecnica.svg" width="32%" alt="Pesquisa sobre dívida técnica: o mesmo código, visões diferentes" /></a>
 </p>
 
-## Bastidores
+## --
 
 <img src="assets/tecnologias.svg" width="100%" alt="Dados: PostgreSQL, MySQL, Power BI. Backend: Java, Spring Boot, Python, Flask. Web: React, TypeScript. Automação: n8n, GitHub Actions. Infraestrutura: Docker, Git." />
 
