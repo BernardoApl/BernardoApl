@@ -15,15 +15,13 @@ Sistema pra um pesqueiro: estoque, locações, reservas e dashboards. Foi eleito
 
 ### Outros projetos
 
-<p align="center">
-  <a href="https://github.com/BernardoApl/Sistema-de-Moeda-Estudantil"><img src="assets/moeda-estudantil.svg" width="32%" alt="Moeda Estudantil, em Python e Flask" /></a>
-  <a href="https://github.com/BernardoApl/Folha-pagamenot-Docker"><img src="assets/folha-de-pagamento.svg" width="32%" alt="Folha de Pagamento, em Java, TypeScript e Docker" /></a>
-  <a href="https://github.com/BernardoApl/survey-technical-debt-perception-roles"><img src="assets/divida-tecnica.svg" width="32%" alt="Pesquisa sobre dívida técnica, em Python" /></a>
-</p>
+- [Moeda Estudantil](https://github.com/BernardoApl/Sistema-de-Moeda-Estudantil): Python e Flask
+- [Folha de Pagamento](https://github.com/BernardoApl/Folha-pagamenot-Docker): Java, TypeScript e Docker
+- [Dívida técnica](https://github.com/BernardoApl/survey-technical-debt-perception-roles): pesquisa em Python
 
 ### O que eu uso
 
-<img src="assets/tecnologias.svg" width="100%" alt="Dados: PostgreSQL, MySQL, Power BI. Backend: Java, Spring Boot, Python, Flask. Web: React, TypeScript. Automação: n8n, GitHub Actions. Infraestrutura: Docker, Git." />
+<img src="https://skillicons.dev/icons?i=java,spring,py,flask,react,ts,postgres,mysql,docker,git,githubactions" alt="Java, Spring, Python, Flask, React, TypeScript, PostgreSQL, MySQL, Docker, Git, GitHub Actions" />
 
 ### Contribuições
 
